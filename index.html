@@ -8,11 +8,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hafiz Syafiq Ahmad Fauzi: Portofolio Front-End, Full-Stack, dan UI/UX">
 <meta property="og:description" content="Mahasiswa Informatika Universitas Siliwangi bersertifikasi LSP Junior Web Programmer. Sepuluh proyek nyata di GitHub: web, mobile, plugin WordPress, QA WebAR, dan game 2D.">
-<meta property="og:image" content="https://hafizsyafiqaf.github.io/Portofolio/share.jpg">
+<meta property="og:image" content="https://hafizsaf.vercel.app/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#161c1a">
-<link rel="canonical" href="https://hafizsyafiqaf.github.io/Portofolio/">
+<link rel="canonical" href="https://hafizsaf.vercel.app/">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +110,7 @@
     }
     #proyek .panel, #web-php .panel { --p-h: 240px; }
     #proyek .section-head, #web-php .section-head { margin-bottom: var(--s-5); }
-    #tentang .frame--cert, #kolaborasi .frame--split { min-height: 460px; }
+    #tentang .frame--cert, #magang .magang-media, #kolaborasi .frame--split { min-height: 460px; }
   }
 
   /* Keep dealt CSS ground sections aligned to exact whole-screen rhythm */
@@ -171,6 +171,78 @@
     #tentang .rows > li { padding-block: 10px; }
     #tentang .frame--cert { --ratio: 118%; margin-top: var(--s-4); }
     #tentang .cert-btn { padding: 10px; }
+  }
+
+  /* Screen 3: Pengalaman Magang 40 Hari (PT. Exempli Gratia Indonesia) */
+  #magang .split-col { display: flex; flex-direction: column; gap: var(--s-4); }
+  #magang .magang__sub { font-size: var(--t-small); font-family: var(--font-mono); color: var(--accent); margin: 0; }
+  #magang .rows { margin-top: var(--s-2); }
+  #magang .rows__value { overflow-wrap: anywhere; text-align: right; }
+  #magang .magang__links { display: flex; flex-wrap: wrap; gap: var(--s-5); }
+  .magang-media {
+    display: flex; flex-direction: column; gap: var(--s-3);
+    min-width: 0; min-height: 0;
+  }
+  .magang-cert {
+    position: relative; flex: 1 1 0; min-height: 240px;
+    background: radial-gradient(ellipse 75% 85% at 50% 35%, #232d2a 0%, #111614 100%);
+    border: 1px solid var(--line); border-radius: var(--r-lg);
+    overflow: hidden;
+  }
+  .magang-cert__btn {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    padding: clamp(10px, 1.4vw, 18px); border: 0; background: transparent;
+    display: flex; align-items: center; justify-content: center; cursor: zoom-in;
+  }
+  .magang-cert__btn:focus-visible, .magang-photo__btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  .magang-cert__btn > picture { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+  .magang-cert__btn img {
+    width: auto; height: auto; max-width: 100%; max-height: 100%;
+    object-fit: contain; border-radius: var(--r-sm);
+    box-shadow: 0 14px 32px -12px rgb(0 0 0 / 0.6);
+    transition: transform 260ms var(--ease);
+  }
+  .magang-photos {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3);
+    flex: 0 0 auto;
+  }
+  .magang-photo {
+    position: relative; aspect-ratio: 16 / 9;
+    background: #111614; border: 1px solid var(--line); border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .magang-photo__btn {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    padding: 0; border: 0; background: transparent; cursor: zoom-in;
+  }
+  .magang-photo__btn > picture { display: block; width: 100%; height: 100%; }
+  .magang-photo__btn img {
+    width: 100%; height: 100%; max-width: none;
+    object-fit: cover; object-position: var(--m-pos, 50% 30%);
+    transition: transform 260ms var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .magang-cert__btn:hover img, .magang-photo__btn:hover img { transform: scale(1.022); }
+  }
+  @media (min-width: 1024px) {
+    #magang > .wrap > .grid { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+    #magang .split-col { align-self: start; }
+    #magang .magang-media { height: 100%; }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    #magang .split-col { gap: var(--s-3); }
+    #magang .rows > li { padding-block: 10px; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #magang .split-col { gap: var(--s-3); }
+    #magang .magang-media { margin-top: var(--s-4); }
+    #magang .magang-cert { flex: none; aspect-ratio: 16 / 10; min-height: 0; }
+  }
+  @media (max-width: 639px) {
+    #magang .split-col { gap: var(--s-3); }
+    #magang .rows > li { padding-block: 10px; }
+    #magang .magang-media { margin-top: var(--s-4); }
+    #magang .magang-cert { flex: none; aspect-ratio: 1.41 / 1; min-height: 0; }
   }
 
   /* Native lightbox dialog for full-resolution LSP certificate */
@@ -443,6 +515,7 @@
     <nav class="nav__links" aria-label="Utama">
       <div class="nav__item"><a class="nav__link" href="#beranda">Beranda</a></div>
       <div class="nav__item"><a class="nav__link" href="#tentang">Tentang</a></div>
+      <div class="nav__item"><a class="nav__link" href="#magang">Magang</a></div>
       <div class="nav__item"><a class="nav__link" href="#keahlian">Keahlian</a></div>
       <div class="nav__item">
         <a class="nav__link" href="#proyek">Proyek <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -563,7 +636,59 @@
     </div>
   </section>
 
-  <!-- Screen 3: Spesialis & Tech Skills (liquid-type + 3 kategori nyata + real icons mosaic) -->
+  <!-- Screen 3: Pengalaman Magang 40 Hari (PT. Exempli Gratia Indonesia) -->
+  <section class="section ground-surface" id="magang" style="--h: 1; --hm: 2" aria-labelledby="magang-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 split-col">
+          <p class="magang__sub">Magang · 40 Hari Kerja</p>
+          <h2 id="magang-h">PT. Exempli Gratia Indonesia</h2>
+          <p class="t-lead">Menjalani magang sebagai Front-End Developer dan Project Manager pada periode Mei hingga Juli 2026.</p>
+          <p>Mengatur alur kerja dan jadwal tim selama 40 hari kerja sekaligus membangun antarmuka responsif Plugin WordPress Absensi Sekolah v1.0.0 untuk delapan modul utama hingga presentasi Demo Day.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Peran</span><span class="rows__value">Front-End &amp; Project Manager</span></li>
+            <li><span class="rows__name">Periode</span><span class="rows__value">Mei – Juli 2026 (40 hari)</span></li>
+            <li><span class="rows__name">Produk</span><span class="rows__value">Plugin WP Absensi Sekolah v1.0.0</span></li>
+            <li><span class="rows__name">Lokasi</span><span class="rows__value">Kota Tasikmalaya</span></li>
+          </ul>
+          <div class="magang__links">
+            <a class="link" href="assets/img/magang/sertifikat-magang.jpg" target="_blank" rel="noopener noreferrer" data-shot-open data-shot-src="assets/img/magang/sertifikat-magang.jpg" data-shot-title="Sertifikat Magang — PT. Exempli Gratia Indonesia">Perbesar sertifikat magang</a>
+            <a class="link" href="#proyek-absensi">Lihat produk magang</a>
+          </div>
+        </div>
+        <div class="magang-media span-6 start-7" data-visual>
+          <div class="magang-cert">
+            <button class="magang-cert__btn" type="button" data-shot-open data-shot-src="assets/img/magang/sertifikat-magang.jpg" data-shot-title="Sertifikat Magang — PT. Exempli Gratia Indonesia" aria-label="Perbesar sertifikat magang PT. Exempli Gratia Indonesia atas nama Hafiz Syafiq Ahmad Fauzi">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/img/magang/sertifikat-magang-sm.jpg">
+                <img src="assets/img/magang/sertifikat-magang.jpg" alt="Sertifikat Magang PT. Exempli Gratia Indonesia periode Mei hingga Juli 2026 atas nama Hafiz Syafiq Ahmad Fauzi" width="1200" height="848" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </div>
+          <div class="magang-photos">
+            <div class="magang-photo">
+              <button class="magang-photo__btn" type="button" data-shot-open data-shot-src="assets/img/magang/demo-day-full.jpg" data-shot-title="Demo Day Magang — Presentasi Plugin WP Absensi Sekolah" aria-label="Perbesar foto Demo Day presentasi proyek magang di PT. Exempli Gratia Indonesia">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/magang/demo-day-sm.jpg">
+                  <img style="--m-pos: 50% 28%" src="assets/img/magang/demo-day.jpg" alt="Dokumentasi Demo Day magang menampilkan presentasi Plugin WordPress Absensi Sekolah di layar ruang presentasi" width="640" height="360" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+            <div class="magang-photo">
+              <button class="magang-photo__btn" type="button" data-shot-open data-shot-src="assets/img/magang/mentoring-full.jpg" data-shot-title="Sesi Mentoring Tim Magang — PT. Exempli Gratia Indonesia" aria-label="Perbesar foto sesi mentoring tim magang di PT. Exempli Gratia Indonesia">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/magang/mentoring-sm.jpg">
+                  <img style="--m-pos: 50% 36%" src="assets/img/magang/mentoring.jpg" alt="Dokumentasi sesi mentoring bersama seluruh tim magang di PT. Exempli Gratia Indonesia" width="640" height="360" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 4: Spesialis & Tech Skills (liquid-type + 3 kategori nyata + real icons mosaic) -->
   <section class="section" id="keahlian" style="--h: 1; --hm: 2" aria-labelledby="keahlian-h">
     <div class="wrap">
       <div class="section-head" data-moment="liquid-type" data-moment-opts='{"strength": 0.9}'>
@@ -1043,6 +1168,7 @@
           <ul>
             <li><a href="#beranda">Beranda</a></li>
             <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#magang">Magang</a></li>
             <li><a href="#keahlian">Keahlian</a></li>
             <li><a href="#proyek">Proyek utama</a></li>
             <li><a href="#kolaborasi">Kolaborasi</a></li>
