@@ -1,0 +1,1229 @@
+<!doctype html>
+<html lang="id" data-type="software" data-radius="sharp" data-ground="sky" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafiz Syafiq Ahmad Fauzi: Portofolio Front-End, Full-Stack, dan UI/UX</title>
+<meta name="description" content="Portofolio Hafiz Syafiq Ahmad Fauzi, mahasiswa Informatika Universitas Siliwangi bersertifikasi LSP Junior Web Programmer, menampilkan sepuluh proyek nyata di GitHub.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hafiz Syafiq Ahmad Fauzi: Portofolio Front-End, Full-Stack, dan UI/UX">
+<meta property="og:description" content="Mahasiswa Informatika Universitas Siliwangi bersertifikasi LSP Junior Web Programmer. Sepuluh proyek nyata di GitHub: web, mobile, plugin WordPress, QA WebAR, dan game 2D.">
+<meta property="og:image" content="https://hafizsyafiqaf.github.io/Portofolio/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#161c1a">
+<link rel="canonical" href="https://hafizsyafiqaf.github.io/Portofolio/">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #161c1a; --p-surface: #1f2725; --p-ink: #e3e2da; --p-muted: #8e948d;
+  --p-accent: #9fc7b8; --p-accent-ink: #161c1a; --p-action: #9fc7b8; --p-action-ink: #161c1a;
+  --p-inv-bg: #e3e2da; --p-inv-surface: #d3d2cb; --p-inv-ink: #161c1a; --p-inv-muted: #555a55;
+  --p-inv-accent: #161c1a; --p-inv-accent-ink: #e3e2da; --p-inv-action: #161c1a; --p-inv-action-ink: #e3e2da;
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.028em;
+  --display-tracking-xl: -0.036em;
+  --display-stretch: 96%;
+  --ly-scale: 0.96;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/window/fragment.css">
+<link rel="stylesheet" href="assets/ui/diff-review/fragment.css">
+<link rel="stylesheet" href="assets/ui/stat/fragment.css">
+<link rel="stylesheet" href="assets/ui/toggles/fragment.css">
+<link rel="stylesheet" href="assets/ui/notify/fragment.css">
+<link rel="stylesheet" href="assets/ui/checklist/fragment.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+<style>
+  @media (max-width: 359px) {
+    .nav__bar { gap: 6px; }
+    .nav:not(.is-open) .nav__actions .btn { padding-inline: 10px; font-size: 13px; }
+  }
+
+  /* Screen 1: Beranda (hero--split with real portrait photo) */
+  .hero--split .hero__text { display: flex; flex-direction: column; }
+  .hero--split .hero__text > * + * { margin-top: var(--s-4); }
+  .hero--split .hero__text > .hero__kicker { margin-top: 0; color: var(--accent); font-weight: 500; }
+  .hero--split .hero__text > h1 { margin-top: var(--s-3); max-width: none; }
+  .hero--split .hero__lead { color: var(--ink); max-width: 44ch; }
+  .hero--split .hero__text > .btn-row { margin-top: var(--s-6); }
+  .hero--split .hero__media {
+    background: #1a211f;
+    border: 1px solid var(--line);
+    --ly-pos: 50% 18%;
+    --ly-pos-phone: 50% 16%;
+  }
+  .hero--split .hero__media > picture { display: block; width: 100%; height: 100%; }
+  .hero--split .hero__media > picture > img {
+    position: absolute; inset: 0; width: 100%; height: 100%; max-width: none;
+    object-fit: cover; object-position: var(--ly-pos, 50% 18%);
+  }
+  @media (min-width: 1024px) {
+    .hero--split .hero__text { height: 100%; }
+    .hero--split .hero__text > .hero-facts { margin-top: auto; padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 1023px) {
+    .hero--split .hero__media > picture > img { object-position: var(--ly-pos-phone, 50% 16%); }
+  }
+  @media (max-width: 639px) {
+    .hero--split .hero__text > * + * { margin-top: var(--s-3); }
+    .hero--split .hero__text > .btn-row { margin-top: var(--s-4); }
+    .hero--split .hero__media { min-height: 220px; margin-top: var(--s-4); }
+  }
+
+  /* Short Windows laptop viewports (e.g. 1280x680, 1366x650, 1536x730 at 125% scaling):
+     allow sections after hero to grow past 100svh so cards never spill onto the next section,
+     while giving .app.fill an explicit height so flex: 1 1 0 never collapses it */
+  @media (min-width: 1024px) and (max-height: 820px) {
+    main > section:not(.hero) {
+      height: auto !important;
+      min-height: calc(var(--h, 1) * 100svh);
+      display: flex;
+      flex-direction: column;
+    }
+    main > section:not(.hero) > .wrap {
+      flex: 1 0 auto;
+      height: auto;
+    }
+    #unggulan > .wrap > .app.fill {
+      flex: 0 0 auto;
+      height: clamp(480px, 68svh, 560px);
+    }
+    #proyek .panel, #web-php .panel { --p-h: 240px; }
+    #proyek .section-head, #web-php .section-head { margin-bottom: var(--s-5); }
+    #tentang .frame--cert, #kolaborasi .frame--split { min-height: 460px; }
+  }
+
+  /* Keep dealt CSS ground sections aligned to exact whole-screen rhythm */
+  main > section#proyek.bg-mist, main > section#tentang.bg-dots {
+    --g-screen: calc(var(--h, 1) * 100svh);
+    padding: var(--padt) 0 calc(var(--padb) + var(--bar)) !important;
+    display: flex;
+    flex-direction: column;
+    align-content: normal;
+  }
+  @media (max-width: 639px) {
+    main > section#proyek.bg-mist, main > section#tentang.bg-dots {
+      --g-screen: calc(var(--hm, var(--h, 1)) * 100lvh);
+      display: grid;
+    }
+  }
+
+  /* Screen 2: Tentang & Sertifikasi LSP Junior Web Programmer */
+  #tentang .split-col { display: flex; flex-direction: column; gap: var(--s-4); }
+  #tentang .tentang__sub { font-size: var(--t-small); font-family: var(--font-mono); color: var(--accent); margin: 0; }
+  #tentang .rows { margin-top: var(--s-2); }
+  #tentang .rows__value { overflow-wrap: anywhere; text-align: right; }
+  #tentang .frame--cert {
+    --ratio: 112%;
+    padding: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+  }
+  #tentang .cert-btn {
+    position: absolute; inset: 0; width: 100%; height: 100%; padding: 14px;
+    display: flex; align-items: center; justify-content: center;
+    background: transparent; border: 0; cursor: zoom-in;
+  }
+  #tentang .cert-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  #tentang .cert-btn > picture { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+  #tentang .cert-btn img {
+    width: auto; height: 100%; max-width: 100%; max-height: 100%;
+    object-fit: contain; border-radius: 2px;
+    box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.55);
+  }
+  @media (min-width: 1024px) {
+    #tentang > .wrap > .grid { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+    #tentang .split-col { align-self: start; }
+    #tentang .frame--cert { height: 100%; min-height: 0; --ratio: 0%; }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    #tentang .split-col { gap: var(--s-3); }
+    #tentang .rows > li { padding-block: 10px; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #tentang .split-col { gap: var(--s-3); }
+    #tentang .frame--cert { --ratio: 62%; margin-top: var(--s-4); }
+  }
+  @media (max-width: 639px) {
+    #tentang .split-col { gap: var(--s-3); }
+    #tentang .rows > li { padding-block: 10px; }
+    #tentang .frame--cert { --ratio: 118%; margin-top: var(--s-4); }
+    #tentang .cert-btn { padding: 10px; }
+  }
+
+  /* Native lightbox dialog for full-resolution LSP certificate */
+  dialog.cert-modal {
+    padding: 0; border: 1px solid var(--line-strong); border-radius: var(--r-md);
+    background: var(--p-surface); color: var(--p-ink);
+    max-width: min(92vw, 760px); max-height: 92svh; overflow: auto;
+    margin: auto;
+  }
+  dialog.cert-modal::backdrop { background: rgb(10 14 13 / 0.82); }
+  .cert-modal__bar {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+    padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; background: var(--p-surface); z-index: 1;
+  }
+  .cert-modal__title { font-size: var(--t-small); font-weight: 500; margin: 0; }
+  .cert-modal__close {
+    min-width: 44px; min-height: 36px; padding: 0 var(--s-3);
+    border: 1px solid var(--line-strong); border-radius: var(--r-btn);
+    background: var(--p-bg); color: var(--p-ink); font-size: var(--t-small); cursor: pointer;
+  }
+  .cert-modal__close:hover { border-color: var(--accent); }
+  dialog.cert-modal.cert-modal--phone { max-width: min(92vw, 420px); }
+  .cert-modal__img { display: block; width: 100%; height: auto; padding: var(--s-4); }
+
+  /* Screen 3: Spesialis & Tech Skills (liquid-type + 3 tracks on 12-col grid + real icon mosaic) */
+  #keahlian .section-head { margin-bottom: var(--s-5); gap: var(--s-3); }
+  #keahlian .mo-lt__type { font-size: clamp(32px, 3.8vw, 54px); line-height: 1.06; max-width: 24ch; }
+  .skill-tracks { margin-bottom: var(--s-5); row-gap: var(--s-4); }
+  .skill-track { display: grid; gap: var(--s-2); align-content: start; }
+  .skill-track__label {
+    margin: 0; font-size: var(--t-small); font-family: var(--font-mono);
+    font-weight: 500; color: var(--accent); letter-spacing: 0;
+  }
+  .skill-track p:not(.skill-track__label) { margin: 0; font-size: var(--t-small); line-height: 1.5; color: var(--ink); }
+  #keahlian .ic-grid { margin-top: 0; }
+  #keahlian .ic-cell { padding: 14px 16px; gap: 12px; }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    #keahlian .section-head { margin-bottom: var(--s-4); }
+    .skill-tracks { margin-bottom: var(--s-4); }
+    #keahlian .ic-cell { padding: 10px 12px; gap: 8px; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #keahlian { --h: 1; }
+    .skill-tracks { margin-bottom: var(--s-4); row-gap: var(--s-3); }
+    #keahlian .ic-cell { padding: 12px; gap: 8px; }
+  }
+  @media (max-width: 639px) {
+    .skill-tracks { margin-bottom: var(--s-4); row-gap: var(--s-4); }
+    #keahlian .ic-cell { padding: 12px; gap: 10px; }
+  }
+
+  /* Two-pane showcase frame */
+  .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
+  .app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  .app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
+  .app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
+  @media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+  @media (max-width: 1023px) {
+    .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .app > .app__pane--list { max-height: 252px; }
+    .app > .app__pane--list::after { display: none; }
+    .app .ui-win__side { display: none; }
+    .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
+    .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
+  }
+  @media (max-width: 639px) {
+    .app.ui { grid-template-rows: minmax(0, 1fr); }
+    .app > .app__pane--list { display: none; }
+    .app > .app__pane + .app__pane { border-top: 0; }
+  }
+
+  /* nav-cards dropdown panels */
+  .menu-card .panel { --p-h: 168px; }
+
+  /* features-2x2 project panels + #web-php two-card showcase (real project screenshots) */
+  #proyek .panel, #web-php .panel { --p-h: 312px; }
+  #proyek .card__meta, #web-php .card__meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2) var(--s-3); margin-top: var(--s-3); }
+  #proyek .card__role, #web-php .card__role { font-size: var(--t-small); font-family: var(--font-mono); color: var(--muted); }
+  #web-php .grid { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+  .panel.panel--shot {
+    background: radial-gradient(ellipse 72% 84% at 50% 30%, #242f2b 0%, #101513 100%) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+  .panel.panel--shot::before { display: none; }
+  .shot-btn {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    padding: clamp(12px, 1.8vw, 22px); border: 0; background: transparent;
+    display: flex; align-items: center; justify-content: center;
+    cursor: zoom-in; overflow: hidden;
+  }
+  .shot-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  .shot-btn > picture {
+    display: flex; align-items: center; justify-content: center;
+    width: 100%; height: 100%;
+  }
+  .shot-btn > picture > img {
+    width: auto; height: auto; max-width: 100%; max-height: 100%;
+    object-fit: contain;
+    border-radius: var(--r-sm);
+    box-shadow: 0 18px 36px -12px rgb(0 0 0 / 0.68), 0 0 0 1px rgb(227 226 218 / 0.14);
+    transition: transform 260ms var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .shot-btn:hover > picture > img { transform: translateY(-2px) scale(1.02); }
+  }
+  .shot-btn--phone { padding: 14px 16px; }
+  .phone-mock {
+    display: flex; height: 100%; width: auto; aspect-ratio: 300 / 602; max-width: 100%;
+    border-radius: 16px; overflow: hidden;
+    border: 4px solid #090c0b; background: #0d100f;
+    box-shadow: 0 18px 36px -10px rgb(0 0 0 / 0.72), 0 0 0 1px rgb(159 199 184 / 0.16);
+    transition: transform 260ms var(--ease);
+  }
+  .phone-mock > picture { display: block; width: 100%; height: 100%; }
+  .phone-mock img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 0%; }
+  @media (hover: hover) and (pointer: fine) {
+    .shot-btn--phone:hover .phone-mock { transform: translateY(-2px) scale(1.022); }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    #proyek .section-head, #web-php .section-head { margin-bottom: var(--s-5); }
+    #proyek .card, #web-php .card { padding: 20px; gap: var(--s-1); }
+    #proyek .card__meta, #web-php .card__meta { margin-top: var(--s-2); }
+    #proyek .panel, #web-php .panel { --p-h: 212px; }
+    #kolaborasi .section-head { margin-bottom: var(--s-5); }
+    #kolaborasi .frame--split { --ratio: 68%; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #proyek { --h: 2; }
+    #proyek .panel, #web-php .panel { --p-h: 224px; }
+    #proyek .card, #web-php .card { padding: 22px; }
+  }
+  @media (max-width: 639px) {
+    #proyek .section-head, #web-php .section-head { margin-bottom: var(--s-3); gap: var(--s-2); }
+    #proyek .grid, #web-php .grid { row-gap: var(--s-3); }
+    #proyek .card, #web-php .card { --c-pad: 14px; padding: 14px; gap: var(--s-1); }
+    #proyek .card__meta, #web-php .card__meta { margin-top: var(--s-1); }
+    #proyek .card__role, #web-php .card__role { display: none; }
+    #proyek .panel { --p-h: 112px; margin-top: var(--s-2); }
+    #web-php .panel { --p-h: 168px; margin-top: var(--s-2); }
+    #proyek .stage, #web-php .stage { --fade-h: 32px; }
+    .shot-btn { padding: 8px 10px; }
+    .shot-btn--phone { padding: 8px 12px; }
+    .phone-mock { border-width: 3px; border-radius: 10px; }
+  }
+
+  /* tabs-tour panel & real browser screenshots inside #kolaborasi */
+  #kolaborasi .tab-body { margin-top: var(--s-5); display: grid; gap: var(--s-3); min-height: 172px; align-content: start; }
+  #kolaborasi .tab-role { font-size: var(--t-small); font-family: var(--font-mono); color: var(--muted); margin: 0; }
+  #kolaborasi .tab-links { display: flex; flex-wrap: wrap; gap: var(--s-5); }
+  #kolaborasi .frame--split { --ratio: 84%; }
+  #kolaborasi .ui-checks { min-height: 100%; }
+  #kolaborasi .stage--shot {
+    display: flex; align-items: center; justify-content: center;
+    padding: clamp(14px, 2.2vw, 24px);
+    background: radial-gradient(ellipse 82% 80% at 50% 25%, #232d2a 0%, #141a18 100%);
+  }
+  #kolaborasi .stage--shot > .browser-shot {
+    position: relative; width: 100%; max-width: 100%;
+    display: flex; flex-direction: column;
+    border-radius: var(--r-md); overflow: hidden;
+    border: 1px solid rgb(227 226 218 / 0.14);
+    background: #0e1312;
+    box-shadow: 0 22px 48px -18px rgb(0 0 0 / 0.65);
+  }
+  .browser-shot__bar {
+    display: flex; align-items: center; gap: 10px;
+    height: 30px; padding: 0 12px; flex: none;
+    background: #1a211f; border-bottom: 1px solid rgb(227 226 218 / 0.1);
+    font-family: var(--font-mono); font-size: 11px; color: #9aa39c;
+  }
+  .browser-shot__dots { display: inline-flex; gap: 5px; flex: none; }
+  .browser-shot__dots i { width: 7px; height: 7px; border-radius: 50%; background: rgb(227 226 218 / 0.24); }
+  .browser-shot__url { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .browser-shot__btn {
+    display: block; width: 100%; padding: 0; border: 0; background: #0e1312;
+    cursor: zoom-in; overflow: hidden;
+  }
+  .browser-shot__btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  .browser-shot__btn picture { display: block; width: 100%; }
+  .browser-shot__btn img { display: block; width: 100%; height: auto; transition: transform 260ms var(--ease); }
+  @media (hover: hover) and (pointer: fine) {
+    .browser-shot__btn:hover img { transform: scale(1.02); }
+  }
+  @media (min-width: 1024px) {
+    #kolaborasi > .wrap > .grid { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+    #kolaborasi .frame--split { height: 100%; min-height: 0; --ratio: 0%; }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #kolaborasi .section-head { margin-bottom: var(--s-5); }
+    #kolaborasi .tab-body { min-height: 148px; margin-top: var(--s-4); }
+    #kolaborasi .frame--split { --ratio: 50%; margin-top: var(--s-4); }
+  }
+  @media (max-width: 639px) {
+    #kolaborasi .section-head { margin-bottom: var(--s-3); gap: var(--s-2); }
+    #kolaborasi .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 5px; }
+    #kolaborasi .tab { flex: 0 0 auto; padding: 0 8px; font-size: 13px; white-space: nowrap; }
+    #kolaborasi .tab-body { min-height: 116px; gap: var(--s-2); margin-top: var(--s-3); }
+    #kolaborasi .frame--split { --ratio: 64%; margin-top: var(--s-3); }
+  }
+
+  /* Screen 9: Mari Terkoneksi + Footer (close--word, exact 1 screen at 1440x900 & zero overlap at 720p) */
+  .connect-list { margin: 0; padding: 0; row-gap: var(--s-3); }
+  .connect-item {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
+    padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--r-md);
+    background: var(--surface); color: var(--ink); text-decoration: none;
+    transition: border-color var(--dur) var(--ease);
+  }
+  .connect-item:hover, .connect-item:focus-visible { border-color: var(--accent); }
+  .connect-item__meta { display: grid; gap: 2px; min-width: 0; }
+  .connect-item__label { font-size: var(--t-label); font-family: var(--font-mono); color: var(--muted); }
+  .connect-item__val { font-size: var(--t-small); font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+  .connect-item__ico { width: 20px; height: 20px; flex: none; color: var(--accent); }
+
+  footer#kontak.closing {
+    --padt: 92px;
+    height: auto;
+    min-height: calc(var(--h, 1) * 100svh);
+  }
+  footer#kontak.closing > .wrap {
+    height: auto;
+    min-height: calc(100svh - var(--padt) - var(--padb) - var(--bar));
+    grid-template-rows: auto auto;
+    align-content: space-between;
+    row-gap: clamp(20px, 3svh, 32px);
+  }
+  footer#kontak .closing__cta {
+    gap: clamp(14px, 2svh, 20px);
+  }
+  footer#kontak .closing__links {
+    gap: var(--s-5);
+  }
+  footer#kontak .footer__legal {
+    padding-top: var(--s-4);
+  }
+  footer#kontak .footer__col ul {
+    gap: var(--s-2);
+  }
+  .close__word {
+    margin-top: 0;
+    font-size: clamp(44px, min(8.8vw, 11svh), 112px);
+    line-height: 1.02;
+    padding-block: 0.04em;
+    overflow: visible;
+  }
+  @media (max-width: 639px) {
+    footer#kontak.closing {
+      --padt: 96px;
+      min-height: calc(var(--hm, var(--h, 1)) * 100lvh);
+    }
+    footer#kontak.closing > .wrap {
+      min-height: 0;
+      align-content: start;
+      row-gap: var(--s-7);
+    }
+    .close__word { font-size: clamp(40px, 13.5vw, 72px); }
+  }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#beranda">Lewati ke konten</a>
+    <a class="nav__logo" href="#beranda">HafizSAF</a>
+    <nav class="nav__links" aria-label="Utama">
+      <div class="nav__item"><a class="nav__link" href="#beranda">Beranda</a></div>
+      <div class="nav__item"><a class="nav__link" href="#tentang">Tentang</a></div>
+      <div class="nav__item"><a class="nav__link" href="#keahlian">Keahlian</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#proyek">Proyek <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#proyek-kosmanage">
+              <div class="panel" style="background:var(--ground-bg)" aria-hidden="true">
+                <div class="stage stage--fade-br"><div class="at-corner" style="--ax:18px;--ay:18px">
+                  <div class="ui ui-panel ui-stat" data-ui="stat" data-ui-still data-from="18" data-to="22" data-suffix="">
+                    <div class="ui-stat__head">
+                      <div class="ui-stat__top"><span class="ui-stat__label">Kamar terisi</span><span class="ui-stat__range">Des 2026</span></div>
+                      <div class="ui-stat__line"><span class="ui-stat__num" data-stat-num>22</span><span class="ui-chip ui-chip--plain ui-stat__delta">RBAC</span><span class="ui-stat__sub">Admin &amp; Penghuni</span></div>
+                    </div>
+                  </div>
+                </div></div>
+              </div>
+              <span class="t-card">KosManage</span>
+              <span class="t-small muted">Manajemen kos berbasis React, TypeScript, Express</span>
+            </a>
+            <a class="menu-card span-4" href="#proyek-nexrep">
+              <div class="panel" style="background:#d9ccb7" aria-hidden="true">
+                <div class="stage stage--fade-br"><div class="at-corner" style="--ax:18px;--ay:18px">
+                  <div class="ui ui-panel ui-toggles" data-ui="toggles" data-ui-still>
+                    <div class="ui-head"><div class="ui-title">NexRep Sync</div><span class="ui-spacer"></span><div class="ui-meta" data-tg-count>2 dari 2 aktif</div></div>
+                    <ul class="ui-toggles__list">
+                      <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Smart Routine Sync</span><span class="ui-tg__sub">Deteksi perubahan sesi</span></span><span class="ui-switch is-on" aria-hidden="true"><i></i></span></li>
+                      <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Mode Coach ke Trainee</span><span class="ui-tg__sub">Satu akun dua peran</span></span><span class="ui-switch is-on" aria-hidden="true"><i></i></span></li>
+                    </ul>
+                  </div>
+                </div></div>
+              </div>
+              <span class="t-card">NexRep</span>
+              <span class="t-small muted">Aplikasi fitness mobile Expo dan Supabase RLS</span>
+            </a>
+            <a class="menu-card span-4" href="#proyek-absensi">
+              <div class="panel" style="background:#cdd6c6" aria-hidden="true">
+                <div class="stage stage--fade-br"><div class="at-corner" style="--ax:18px;--ay:18px">
+                  <div class="ui ui-notify" data-ui="notify" data-ui-still>
+                    <ul class="ui-notify__list">
+                      <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Kiosk Selfie + GPS<time>v1.0.0</time></span><span class="ui-note__body">Validasi radius haversine</span></span></li>
+                      <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Kiosk RFID Guru<time>40 hari</time></span><span class="ui-note__body">Debounce anti double-tap</span></span></li>
+                    </ul>
+                  </div>
+                </div></div>
+              </div>
+              <span class="t-card">Absensi Sekolah WordPress</span>
+              <span class="t-small muted">Plugin WordPress mandiri untuk siswa dan guru</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#kolaborasi">Kolaborasi</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#kontak">Hubungi saya</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Screen 1: Beranda (Split Hero: ringkasan singkat + tombol hubungi + foto potret) -->
+  <section class="hero hero--split" id="beranda" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-5">
+          <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Halo semuanya · Mahasiswa Informatika Universitas Siliwangi</p>
+          <h1 id="hero-h">Portofolio Hafiz Syafiq Ahmad Fauzi</h1>
+          <p class="hero__lead">Halaman ini menampilkan proyek nyata dan kontribusi saya sebagai pengembang Front-End, Full-Stack, QA WebAR, dan game 2D.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#kontak">Hubungi saya<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#proyek">Lihat proyek</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Fokus</dt><dd>Front-End &amp; Full-Stack</dd></div>
+            <div><dt>Repositori</dt><dd>10 proyek GitHub</dd></div>
+            <div><dt>Sertifikasi</dt><dd>LSP Web Programmer</dd></div>
+          </dl>
+        </div>
+        <div class="hero__media span-6 start-7">
+          <picture>
+            <source media="(max-width: 639px)" srcset="assets/img/hafiz-portrait-sm.jpg">
+            <img src="assets/img/hafiz-portrait.jpg" alt="Potret Hafiz Syafiq Ahmad Fauzi, mahasiswa Informatika Universitas Siliwangi" width="753" height="1024" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2: Tentang Saya & Bukti Sertifikasi LSP Junior Web Programmer -->
+  <section class="section bg-dots" id="tentang" style="--h: 1; --hm: 2" aria-labelledby="tentang-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 split-col">
+          <p class="tentang__sub">Mahasiswa Informatika</p>
+          <h2 id="tentang-h">Tentang Hafiz Syafiq</h2>
+          <p class="t-lead">Mahasiswa Informatika semester 6 yang berfokus pada Front-End Development, Full-Stack dan memiliki minat pada UI/UX Design.</p>
+          <p>Berpengalaman mengembangkan tampilan website menggunakan HTML, CSS, dan JavaScript dalam proyek individu maupun tim. Tertarik membangun antarmuka yang user-friendly serta terus mengembangkan kemampuan dalam pengembangan web modern.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Sertifikasi</span><span class="rows__value">LSP Junior Web Programmer</span></li>
+            <li><span class="rows__name">Lembaga</span><span class="rows__value">LSP Universitas Siliwangi</span></li>
+            <li><span class="rows__name">Tanggal uji</span><span class="rows__value">10 Agustus 2026</span></li>
+            <li><span class="rows__name">No. surat</span><span class="rows__value">259/UN58/PP.26.11/2026</span></li>
+          </ul>
+          <p><a class="link" href="assets/img/sertifikat-lsp-jwp.jpg" target="_blank" rel="noopener noreferrer" data-cert-open>Perbesar bukti sertifikasi LSP</a></p>
+        </div>
+        <div class="frame frame--split frame--cert span-6 start-7" data-visual>
+          <button class="cert-btn" type="button" data-cert-open aria-label="Perbesar surat keterangan sertifikasi LSP Junior Web Programmer Universitas Siliwangi">
+            <picture>
+              <source media="(max-width: 639px)" srcset="assets/img/sertifikat-lsp-jwp-sm.jpg">
+              <img src="assets/img/sertifikat-lsp-jwp.jpg" alt="Surat Keterangan Sertifikasi Kompetensi LSP Universitas Siliwangi skema Junior Web Programmer atas nama Hafiz Syafiq Ahmad Fauzi dinyatakan Kompeten pada 10 Agustus 2026" width="722" height="932" loading="lazy" decoding="async">
+            </picture>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 3: Spesialis & Tech Skills (liquid-type + 3 kategori nyata + real icons mosaic) -->
+  <section class="section" id="keahlian" style="--h: 1; --hm: 2" aria-labelledby="keahlian-h">
+    <div class="wrap">
+      <div class="section-head" data-moment="liquid-type" data-moment-opts='{"strength": 0.9}'>
+        <h2 id="keahlian-h" class="mo-lt__type">Spesialis dan tech skills</h2>
+        <p><a class="link" href="https://github.com/HafizSyafiqAF?tab=repositories" target="_blank" rel="noopener noreferrer">Lihat semua repositori GitHub</a></p>
+      </div>
+      <div class="grid skill-tracks">
+        <div class="skill-track span-4">
+          <p class="skill-track__label">Frontend Dasar &amp; Modern</p>
+          <p>HTML5, CSS3, JavaScript, TypeScript, React 18, React Native (Expo), Vite, Tailwind CSS, Bootstrap 5, WordPress, dan Figma.</p>
+        </div>
+        <div class="skill-track span-4">
+          <p class="skill-track__label">Backend</p>
+          <p>PHP (MVC &amp; plugin WordPress), Express.js, Prisma ORM, Supabase Auth &amp; RLS, Midtrans Snap, serta WhatsApp Cloud API.</p>
+        </div>
+        <div class="skill-track span-4">
+          <p class="skill-track__label">Database &amp; Lainnya</p>
+          <p>MySQL / MariaDB (MusikaClass, Butik Abaya, WordPress), PostgreSQL &amp; SQLite, serta Godot 4 (GDScript) dan QA WebAR.</p>
+        </div>
+      </div>
+      <div class="ic-grid ic-grid--mosaic ic-grid--cols-4 ic-dark">
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="html" src="assets/icons/html.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">HTML &amp; CSS</div><div class="ic-cell__meta">SundaVerse, RacingLine.id, TennisTasik</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="javascript" src="assets/icons/javascript.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">JavaScript</div><div class="ic-cell__meta">Plugin Absensi, SundaVerse, TennisTasik</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="typescript" src="assets/icons/typescript.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">TypeScript</div><div class="ic-cell__meta">KosManage, NexRep, Jelsatra</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="react" src="assets/icons/react.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">React &amp; React Native</div><div class="ic-cell__meta">KosManage, NexRep, Jelsatra</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="tailwindcss" src="assets/icons/tailwindcss.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Tailwind CSS</div><div class="ic-cell__meta">KosManage, Jelsatra</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="bootstrap" src="assets/icons/bootstrap.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Bootstrap 5</div><div class="ic-cell__meta">RacingLine.id (pweb-blog)</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="vitejs" src="assets/icons/vitejs.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Vite</div><div class="ic-cell__meta">KosManage, Jelsatra</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="wordpress" src="assets/icons/wordpress.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">PHP &amp; WordPress</div><div class="ic-cell__meta">Plugin Absensi, MusikaClass, Butik Abaya</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="supabase" src="assets/icons/supabase.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">MySQL, MariaDB &amp; Supabase</div><div class="ic-cell__meta">MusikaClass, Butik Abaya, NexRep RLS</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="prisma" src="assets/icons/prisma.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Express &amp; Prisma</div><div class="ic-cell__meta">Backend API &amp; RBAC KosManage</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="godot" src="assets/icons/godot.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Godot 4 (GDScript)</div><div class="ic-cell__meta">Game 2D TasikVenturas</div></div>
+        </div>
+        <div class="ic-cell">
+          <span class="ic-tile ic-tile--40"><img class="ic" data-icon="figma" src="assets/icons/figma.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <div><div class="ic-cell__name">Figma</div><div class="ic-cell__meta">Desain UI/UX dan prototipe</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 4: app-frame (full-width 10 repo list + real QA/FE code diff from GitHub) -->
+  <section class="section" id="unggulan" aria-labelledby="unggulan-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5">
+          <h2 id="unggulan-h">Sepuluh repositori aktif di GitHub</h2>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <p class="t-lead">Setiap proyek dikerjakan mandiri maupun bersama tim, dari manajemen kos, kelas musik Midtrans, katalog abaya, hingga QA WebAR.</p>
+          <p><a class="link" href="https://github.com/HafizSyafiqAF" target="_blank" rel="noopener noreferrer">Buka profil GitHub</a></p>
+        </div>
+      </div>
+      <div class="ui app fill" role="img" aria-label="Daftar sepuluh repositori GitHub Hafiz Syafiq di sisi kiri dan cuplikan kode perbaikan modal izin kamera pada kolaborasi Jelsatra di sisi kanan" data-ui-pause-host>
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win" data-ui="window" data-ui-still data-open="Publik" data-work="Kolab" data-done="Live">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb">GitHub <i>/</i> <b>HafizSyafiqAF</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Cari</span><span class="ui-kbd">/</span></span>
+            </div>
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Semua<em>10</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Frontend<em>6</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="6" r="2.5"/><path d="M3.5 13.5c.6-2.3 2.4-3.5 4.5-3.5s3.9 1.2 4.5 3.5"/></svg>Fullstack<em>2</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Game<em>1</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>QA<em>1</em></span>
+                <span class="ui-win__label">Rilis</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Pages</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Magang</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Proyek</span><span>Stack</span><span>Peran</span><span>Tahun</span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">KM</span><span class="ui-win__who">kos-manage</span><span class="ui-win__sub">React 18 · Express · Prisma</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">Des 26</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">NR</span><span class="ui-win__who">Nex-Rep</span><span class="ui-win__sub">Expo Router · Supabase RLS</span><span class="ui-win__st is-you" data-st>Fullstack</span><span class="ui-win__age">2026</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">MC</span><span class="ui-win__who">MusikaClass</span><span class="ui-win__sub">PHP · MySQL · Midtrans</span><span class="ui-win__st is-you" data-st>Fullstack</span><span class="ui-win__age">2025</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">BA</span><span class="ui-win__who">butik-abaya</span><span class="ui-win__sub">PHP MVC · Katalog &amp; Admin</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">2026</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">JS</span><span class="ui-win__who">jelsatra</span><span class="ui-win__sub">Kolab ponyonye · WebAR 3D</span><span class="ui-win__st" data-st>QA</span><span class="ui-win__age">Nov 26</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">WP</span><span class="ui-win__who">Absensi WP</span><span class="ui-win__sub">WordPress · PHP · JS · CSS</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">Jul 26</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">TV</span><span class="ui-win__who">tasik-venturas</span><span class="ui-win__sub">Godot 4 · GDScript · 2D</span><span class="ui-win__st" data-st>Game Prog</span><span class="ui-win__age">2026</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">RL</span><span class="ui-win__who">pweb-blog</span><span class="ui-win__sub">RacingLine.id · Bootstrap 5</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">Mei 25</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">SV</span><span class="ui-win__who">PWEB</span><span class="ui-win__sub">SundaVerse · Kuis Aksara</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">Apr 25</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">TT</span><span class="ui-win__who">TennisTasikV2</span><span class="ui-win__sub">HTML · CSS · JavaScript</span><span class="ui-win__st is-done" data-st>Front-end</span><span class="ui-win__age">Des 24</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open" data-ui-loop>
+          <div class="ui ui-panel ui-diff" data-ui="diff-review">
+            <div class="ui-diff__head">
+              <svg class="ui-icon ui-diff__fold" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.25 3.5 3.5 3.5-3.5"/></svg>
+              <span class="ui-diff__tool" aria-hidden="true"><img data-icon="typescript" src="assets/icons/typescript.svg" alt="" width="13" height="13" loading="lazy" decoding="async"></span>
+              <span class="ui-diff__repo">ponyonye/jelsatra</span><i class="ui-diff__slash" aria-hidden="true">/</i>
+              <span class="ui-diff__path"><span class="ui-diff__dir">src/ar/</span><b>CameraGuard.tsx</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-diff__stat"><b class="is-add"><span class="ui-diff__was">+4</span><span class="ui-diff__now">+5</span></b><b class="is-del"><span class="ui-diff__was">&minus;1</span><span class="ui-diff__now">&minus;2</span></b><span class="ui-diff__bar" aria-hidden="true"><i class="is-add"></i><i class="is-add"></i><i class="is-add"></i><i class="is-del"></i><i class="is-del"></i></span></span>
+            </div>
+            <div class="ui-diff__hunk"><span>@@ -42,12 +42,15 @@</span> <em class="ui-diff__sig">async function requestCamera(onDenied) {</em></div>
+            <div class="ui-diff__lines">
+              <div class="ui-diff__ln"><i>42</i><i>42</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">try</span> {</span></div>
+              <div class="ui-diff__ln"><i>43</i><i>43</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">const</span> stream = <span class="k">await</span> <span class="f">openCamera</span>({ video: <span class="k">true</span> });</span></div>
+              <div class="ui-diff__ln"><i>44</i><i>44</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">return</span> stream;</span></div>
+              <div class="ui-diff__ln is-del"><i>45</i><i></i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>} <span class="k">catch</span> { <span class="k">return</span> <mark class="ui-diff__w"><span class="k">null</span></mark>; }</span></div>
+              <div class="ui-diff__ln is-add"><i></i><i>45</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>} <span class="k">catch</span> (err) {</span></div>
+              <div class="ui-diff__ln is-target" data-diff-target><i>46</i><i>46</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">if</span> (err?.name === <mark class="ui-diff__w"><span class="s">"NotAllowed"</span></mark>) <span class="f">onDenied</span>();</span></div>
+              <div class="ui-diff__sug" data-diff-sug><div class="ui-diff__ln is-add"><i></i><i>46</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="f">setModalOpen</span>(<span class="k">true</span>); <span class="f">onDenied</span>(err?.name);</span></div></div>
+              <div class="ui-diff__thread">
+                <div class="ui-diff__by">
+                  <span class="ui-avatar" data-tone="4">HS</span>
+                  <span class="ui-diff__name">HafizSyafiqAF</span>
+                  <span class="ui-diff__time">30 Nov</span>
+                  <span class="ui-spacer"></span>
+                  <span class="ui-diff__act" data-diff-act>
+                    <button class="ui-btn ui-btn--sm ui-diff__apply" type="button" tabindex="-1" data-diff-apply><span class="ui-diff__lbl">Terapkan fix</span><i class="ui-diff__spin" aria-hidden="true"></i></button>
+                    <span class="ui-chip ui-diff__done"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.4 2.6 2.6L12 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Merged</span>
+                  </span>
+                </div>
+                <div class="ui-diff__msg">Pastikan modal izin kamera tetap terbuka saat akses ditolak di browser ponsel.</div>
+              </div>
+              <div class="ui-diff__ln is-add"><i></i><i>47</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span><span class="k">return null</span>;</span></div>
+              <div class="ui-diff__ln"><i>47</i><i>48</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>}</span></div>
+              <div class="ui-diff__ln"><i>48</i><i>49</i><span class="ui-diff__code" data-i="0">}</span></div>
+              <div class="ui-diff__ln"><i>49</i><i>50</i><span class="ui-diff__code" data-i="0"></span></div>
+              <div class="ui-diff__ln"><i>50</i><i>51</i><span class="ui-diff__code" data-i="0"><span class="k">export function</span> <span class="f">ArPermissionModal</span>({ open, onRetry }) {</span></div>
+              <div class="ui-diff__ln"><i>51</i><i>52</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">if</span> (!open) <span class="k">return null</span>;</span></div>
+              <div class="ui-diff__ln"><i>52</i><i>53</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="k">return</span> &lt;Dialog role=<span class="s">"alertdialog"</span> onConfirm={onRetry} /&gt;;</span></div>
+              <div class="ui-diff__ln"><i>53</i><i>54</i><span class="ui-diff__code" data-i="0">}</span></div>
+              <div class="ui-diff__ln"><i>54</i><i>55</i><span class="ui-diff__code" data-i="0"></span></div>
+              <div class="ui-diff__ln"><i>55</i><i>56</i><span class="ui-diff__code" data-i="0"><span class="k">export default</span> requestCamera;</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens 5-6: features-2x2 (.g2, bg-mist) — 4 Core Projects -->
+  <section class="section g2 bg-mist" id="proyek" style="--h: 2; --hm: 2" aria-labelledby="proyek-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="proyek-h">Empat proyek utama di GitHub. <span class="muted">Web, mobile, plugin sekolah, dan game 2D.</span></h2>
+        </div>
+        <div class="grid">
+          <!-- Card 1: KosManage (Front-end) -->
+          <article class="card card--row span-6" id="proyek-kosmanage">
+            <h3>Kelola kamar dan tagihan di KosManage</h3>
+            <p>Aplikasi manajemen kos dengan React 18, TypeScript, Express, dan Prisma untuk RBAC kamar, verifikasi bayar, serta WhatsApp.</p>
+            <div class="card__meta">
+              <span class="card__role">Front-end · React · TypeScript</span>
+              <a class="link" href="https://github.com/HafizSyafiqAF/kos-manage" target="_blank" rel="noopener noreferrer">Lihat kode KosManage</a>
+            </div>
+            <div class="panel panel--flush panel--shot">
+              <button class="shot-btn" type="button" data-shot-open data-shot-src="assets/img/projects/kosmanage.jpg" data-shot-title="KosManage — Katalog Kamar &amp; Portal Penghuni" aria-label="Perbesar tangkapan layar aplikasi KosManage">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/projects/kosmanage-sm.jpg">
+                  <img src="assets/img/projects/kosmanage.jpg" alt="Tangkapan layar antarmuka KosManage menampilkan halaman Katalog Kamar dan Pengajuan Sewa dengan daftar kamar Standard Single, Deluxe Ensuite, dan VIP Executive" width="1200" height="580" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: NexRep (Fullstack) -->
+          <article class="card card--row span-6" id="proyek-nexrep">
+            <h3>Catat latihan dan klien di NexRep</h3>
+            <p>Aplikasi mobile B2B2C React Native Expo dengan Smart Routine Sync, deteksi PR otomatis, dan Supabase RLS.</p>
+            <div class="card__meta">
+              <span class="card__role">Fullstack · Expo · Supabase</span>
+              <a class="link" href="https://github.com/HafizSyafiqAF/Nex-Rep" target="_blank" rel="noopener noreferrer">Lihat kode NexRep</a>
+            </div>
+            <div class="panel panel--flush panel--shot panel--phone">
+              <button class="shot-btn shot-btn--phone" type="button" data-shot-open data-shot-src="assets/img/projects/nexrep-full.jpg" data-shot-title="NexRep — Aplikasi Mobile Fitness Tracker" data-shot-portrait="true" aria-label="Perbesar tangkapan layar aplikasi mobile NexRep">
+                <span class="phone-mock">
+                  <picture>
+                    <source media="(max-width: 639px)" srcset="assets/img/projects/nexrep-sm.jpg">
+                    <img src="assets/img/projects/nexrep.jpg" alt="Tangkapan layar aplikasi mobile NexRep menampilkan Ringkasan Mingguan, Smart Routine Hari Ini Push Day A, tombol Mulai Latihan, dan Personal Record" width="300" height="602" loading="lazy" decoding="async">
+                  </picture>
+                </span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="grid">
+        <!-- Card 3: Plugin WP Absensi Sekolah (Front-end) -->
+        <article class="card card--row span-6" id="proyek-absensi">
+          <h3>Rekam absensi sekolah lewat WordPress</h3>
+          <p>Plugin mandiri magang P4 40 hari dengan kiosk selfie GPS haversine, terminal RFID guru, dan ekspor laporan.</p>
+          <div class="card__meta">
+            <span class="card__role">Front-end · WordPress · PHP · JS</span>
+            <a class="link" href="https://github.com/HafizSyafiqAF/Plugin-WP-Absensi-Sekolah" target="_blank" rel="noopener noreferrer">Lihat kode Plugin Absensi</a>
+          </div>
+          <div class="panel panel--flush panel--shot">
+            <button class="shot-btn" type="button" data-shot-open data-shot-src="assets/img/projects/plugin-absensi.jpg" data-shot-title="Plugin WordPress Absensi Sekolah — Dashboard Admin" aria-label="Perbesar tangkapan layar dashboard Plugin WordPress Absensi Sekolah">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/img/projects/plugin-absensi-sm.jpg">
+                <img src="assets/img/projects/plugin-absensi.jpg" alt="Tangkapan layar dashboard admin Plugin WordPress Absensi Sekolah menampilkan ringkasan Total User, Total Group, Grafik Kehadiran mingguan, Aksi Cepat Kiosk RFID, dan tabel Absensi Terbaru" width="1200" height="750" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: TasikVenturas (Game Programmer) -->
+        <article class="card card--row span-6">
+          <h3>Kendalikan fisika motor di TasikVenturas</h3>
+          <p>Game 2D Godot 4 berlatar Tasikmalaya dengan fisika wheelie RigidBody2D, kontrol bensin, kejaran begal, dan tiga chapter.</p>
+          <div class="card__meta">
+            <span class="card__role">Game Programmer · Godot 4</span>
+            <a class="link" href="https://github.com/HafizSyafiqAF/tasik-venturas" target="_blank" rel="noopener noreferrer">Lihat kode TasikVenturas</a>
+          </div>
+          <div class="panel panel--flush panel--shot">
+            <button class="shot-btn" type="button" data-shot-open data-shot-src="assets/img/projects/tasik-venturas.jpg" data-shot-title="TasikVenturas — Gameplay Game 2D Godot 4" aria-label="Perbesar tangkapan layar gameplay game 2D TasikVenturas">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/img/projects/tasik-venturas-sm.jpg">
+                <img style="--shot-pos: 50% 42%" src="assets/img/projects/tasik-venturas.jpg" alt="Tangkapan layar gameplay TasikVenturas menampilkan pengendara motor melaju malam hari melintasi ikon tugu Tasikmalaya lengkap dengan indikator bensin, jarak, dan speedometer" width="1200" height="645" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 7: tabs-tour on contrasting inverse band (.ground-inverse) — QA Collab + 3 Live Web Projects -->
+  <section class="section ground-inverse" id="kolaborasi" style="--h: 1; --hm: 1" aria-labelledby="kolaborasi-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="kolaborasi-h">Kolaborasi QA dan situs web aktif</h2>
+            <p>Kolaborasi WebAR bersama ponyonye dan tiga proyek front-end yang dapat dibuka langsung di GitHub Pages.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Daftar proyek kolaborasi dan web aktif">
+            <button class="tab" type="button" role="tab" aria-selected="true" aria-controls="tab-jelsatra screen-jelsatra">Jelsatra</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="tab-sunda screen-sunda">SundaVerse</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="tab-blog screen-blog">RacingLine</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="tab-tennis screen-tennis">TennisTasik</button>
+          </div>
+
+          <div class="tab-body" role="tabpanel" id="tab-jelsatra">
+            <p class="tab-role">QA · Kolaborasi ponyonye · React 19, TypeScript, model-viewer</p>
+            <p>Jelajah Satwa Nusantara menampilkan model 3D satwa langka Indonesia lewat kamera browser ponsel. Saya menguji alur WebAR dan memperbaiki bug modal izin kamera saat akses ditolak.</p>
+            <div class="tab-links">
+              <a class="link" href="https://github.com/ponyonye/jelsatra" target="_blank" rel="noopener noreferrer">Buka repo Jelsatra</a>
+            </div>
+          </div>
+
+          <div class="tab-body" role="tabpanel" id="tab-sunda" hidden>
+            <p class="tab-role">Front-end · Repo PWEB · HTML, CSS, JavaScript</p>
+            <p>SundaVerse memuat materi sejarah ringkas, pengenalan aksara Sunda, dan empat kuis interaktif: tebak aksara, tebak kata, serta drag-and-drop aksara dan bahasa Sunda.</p>
+            <div class="tab-links">
+              <a class="link" href="https://hafizsyafiqaf.github.io/PWEB/" target="_blank" rel="noopener noreferrer">Buka situs SundaVerse</a>
+              <a class="link" href="https://github.com/HafizSyafiqAF/PWEB" target="_blank" rel="noopener noreferrer">Lihat repo PWEB</a>
+            </div>
+          </div>
+
+          <div class="tab-body" role="tabpanel" id="tab-blog" hidden>
+            <p class="tab-role">Front-end · Repo pweb-blog · HTML, CSS, Bootstrap 5.3</p>
+            <p>RacingLine.id adalah portal blog dan artikel MotoGP dengan daftar berita klasemen, kolom pencarian artikel, serta halaman baca responsif menggunakan Bootstrap 5.</p>
+            <div class="tab-links">
+              <a class="link" href="https://hafizsyafiqaf.github.io/pweb-blog/" target="_blank" rel="noopener noreferrer">Buka situs RacingLine.id</a>
+              <a class="link" href="https://github.com/HafizSyafiqAF/pweb-blog" target="_blank" rel="noopener noreferrer">Lihat repo pweb-blog</a>
+            </div>
+          </div>
+
+          <div class="tab-body" role="tabpanel" id="tab-tennis" hidden>
+            <p class="tab-role">Front-end · Repo TennisTasikV2 · HTML, CSS, JavaScript</p>
+            <p>TennisTasik adalah situs komunitas dan pelatihan tenis di Tasikmalaya dengan halaman profil pelatih, galeri lapangan, daftar paket latihan, dan formulir kontak.</p>
+            <div class="tab-links">
+              <a class="link" href="https://hafizsyafiqaf.github.io/TennisTasikV2/" target="_blank" rel="noopener noreferrer">Buka situs TennisTasik</a>
+              <a class="link" href="https://github.com/HafizSyafiqAF/TennisTasikV2" target="_blank" rel="noopener noreferrer">Lihat repo TennisTasikV2</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="frame frame--split frame--lit span-6 start-7" data-visual>
+          <div class="stage stage--fade-b" id="screen-jelsatra" data-ui-loop>
+            <div class="at-rise fit to-edge" style="--fit-max:520px;--ax:max(24px, 50% - 260px);--ay:32px;--ay-sm:16px">
+              <div class="ui ui-panel ui-checks" data-ui="checklist">
+                <div class="ui-checks__head">
+                  <div class="ui-title">Daftar uji QA · Jelsatra WebAR</div>
+                  <span class="ui-spacer"></span>
+                  <div class="ui-meta" data-checks-count>7 dari 8 lulus</div>
+                </div>
+                <div class="ui-checks__bar"><i data-checks-bar style="--k:0.88"></i></div>
+                <ul class="ui-checks__list">
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Model 3D GLB tampil di @google/model-viewer</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Modal izin kamera muncul saat akses ditolak</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Kamera laptop dan ponsel merespons normal</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Suara satwa dan lisensi audio sesuai sumber</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Rute /satwa/:slug/ar dan deep link berjalan</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Ganti bahasa Indonesia dan Inggris (i18n)</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Lencana status konservasi IUCN terbaca jelas</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Uji regresi kamera Android &amp; iOS Safari</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage stage--shot" id="screen-sunda" hidden>
+            <div class="browser-shot">
+              <div class="browser-shot__bar" aria-hidden="true">
+                <span class="browser-shot__dots"><i></i><i></i><i></i></span>
+                <span class="browser-shot__url">hafizsyafiqaf.github.io/PWEB/</span>
+              </div>
+              <button class="browser-shot__btn" type="button" data-shot-open data-shot-src="assets/img/projects/sundaverse.jpg" data-shot-title="SundaVerse — Portal Belajar &amp; Kuis Aksara Sunda" aria-label="Perbesar tangkapan layar situs SundaVerse">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/projects/sundaverse-sm.jpg">
+                  <img src="assets/img/projects/sundaverse.jpg" alt="Tangkapan layar situs SundaVerse menampilkan halaman utama belajar bahasa dan aksara Sunda dengan ilustrasi budaya Jawa Barat" width="1200" height="586" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+          </div>
+
+          <div class="stage stage--shot" id="screen-blog" hidden>
+            <div class="browser-shot">
+              <div class="browser-shot__bar" aria-hidden="true">
+                <span class="browser-shot__dots"><i></i><i></i><i></i></span>
+                <span class="browser-shot__url">hafizsyafiqaf.github.io/pweb-blog/</span>
+              </div>
+              <button class="browser-shot__btn" type="button" data-shot-open data-shot-src="assets/img/projects/racingline.jpg" data-shot-title="RacingLine.id — Portal Blog &amp; Artikel MotoGP" aria-label="Perbesar tangkapan layar situs RacingLine.id">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/projects/racingline-sm.jpg">
+                  <img src="assets/img/projects/racingline.jpg" alt="Tangkapan layar situs RacingLine.id menampilkan banner utama MotoGP Blog dan Artikel beserta kolom pencarian berita" width="1200" height="584" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+          </div>
+
+          <div class="stage stage--shot" id="screen-tennis" hidden>
+            <div class="browser-shot">
+              <div class="browser-shot__bar" aria-hidden="true">
+                <span class="browser-shot__dots"><i></i><i></i><i></i></span>
+                <span class="browser-shot__url">hafizsyafiqaf.github.io/TennisTasikV2/</span>
+              </div>
+              <button class="browser-shot__btn" type="button" data-shot-open data-shot-src="assets/img/projects/tennistasik.jpg" data-shot-title="TennisTasik — Situs Komunitas &amp; Pelatihan Tenis" aria-label="Perbesar tangkapan layar situs TennisTasik">
+                <picture>
+                  <source media="(max-width: 639px)" srcset="assets/img/projects/tennistasik-sm.jpg">
+                  <img src="assets/img/projects/tennistasik.jpg" alt="Tangkapan layar situs TennisTasik menampilkan halaman utama Grow Your Skill With Us, navigasi Coach Profile, Gallery, Package, dan foto lapangan tenis" width="1200" height="587" loading="lazy" decoding="async">
+                </picture>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 8: Two-card PHP & Commerce Web Projects (MusikaClass Fullstack + Butik Abaya Front-end) -->
+  <section class="section" id="web-php" style="--h: 1; --hm: 2" aria-labelledby="web-php-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="web-php-h">Aplikasi web PHP dan transaksi daring</h2>
+        <p>Implementasi fullstack dari desain UI/UX untuk pendaftaran kelas musik serta front-end katalog butik abaya.</p>
+      </div>
+      <div class="grid">
+        <!-- Card 5: MusikaClass (Fullstack) -->
+        <article class="card card--row span-6" id="proyek-musik">
+          <h3>Daftar kelas dan bayar di MusikaClass</h3>
+          <p>Implementasi fullstack PHP dan MySQL dari desain UI/UX untuk kelas vocal, gitar, drum, keyboard, panel admin, dan Midtrans Snap.</p>
+          <div class="card__meta">
+            <span class="card__role">Fullstack · PHP · MySQL · Midtrans</span>
+            <a class="link" href="https://github.com/HafizSyafiqAF/MusikkaClass" target="_blank" rel="noopener noreferrer">Lihat kode MusikaClass</a>
+          </div>
+          <div class="panel panel--flush panel--shot">
+            <button class="shot-btn" type="button" data-shot-open data-shot-src="assets/img/projects/musikaclass.jpg" data-shot-title="MusikaClass — Pendaftaran Kelas Musik &amp; Midtrans Snap" aria-label="Perbesar tangkapan layar aplikasi web MusikaClass">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/img/projects/musikaclass-sm.jpg">
+                <img src="assets/img/projects/musikaclass.jpg" alt="Tangkapan layar beranda MusikaClass menampilkan judul Wujudkan Impian Musikmu Bersama Kami, tombol Daftar Sekarang, dan ilustrasi grup musik" width="1200" height="586" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Butik Abaya (Front-end) -->
+        <article class="card card--row span-6" id="proyek-abaya">
+          <h3>Katalog dan pesanan di Butik Abaya</h3>
+          <p>Antarmuka front-end toko abaya PHP MVC dengan katalog produk, akun pelanggan, pemesanan, dan dasbor pembayaran.</p>
+          <div class="card__meta">
+            <span class="card__role">Front-end · PHP MVC · HTML · CSS</span>
+            <a class="link" href="https://github.com/HafizSyafiqAF/butik-abaya" target="_blank" rel="noopener noreferrer">Lihat kode Butik Abaya</a>
+          </div>
+          <div class="panel panel--flush panel--shot">
+            <button class="shot-btn" type="button" data-shot-open data-shot-src="assets/img/projects/butik-abaya.jpg" data-shot-title="Butik Abaya (TiaSafara) — Toko Katalog PHP MVC" aria-label="Perbesar tangkapan layar web Butik Abaya">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/img/projects/butik-abaya-sm.jpg">
+                <img src="assets/img/projects/butik-abaya.jpg" alt="Tangkapan layar beranda web Butik Abaya TiaSafara menampilkan katalog Abaya Elegan dan Syar'i, tombol Lihat Katalog, dan koleksi Blue Lotus Set" width="1200" height="585" loading="lazy" decoding="async">
+              </picture>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Screen 9: Mari Terkoneksi + Footer (close-word + footer-dark) -->
+<footer class="footer closing footer--dark" id="kontak" style="--h: 1; --hm: 2" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Mari Terkoneksi</h2>
+          <p class="t-lead">Terbuka untuk magang, kerja lepas front-end, UI/UX, dan kolaborasi pengembangan web.</p>
+        </div>
+        <a class="btn btn--primary" href="mailto:hafizsyafiq936@gmail.com">Kirim email<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+
+      <div class="grid connect-list" role="list" aria-label="Saluran kontak langsung">
+        <div class="span-4" role="listitem">
+          <a class="connect-item" href="mailto:hafizsyafiq936@gmail.com">
+            <span class="connect-item__meta"><span class="connect-item__label">Gmail</span><span class="connect-item__val">hafizsyafiq936@gmail.com</span></span>
+            <svg class="connect-item__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+        <div class="span-4" role="listitem">
+          <a class="connect-item" href="https://github.com/HafizSyafiqAF" target="_blank" rel="noopener noreferrer">
+            <span class="connect-item__meta"><span class="connect-item__label">GitHub</span><span class="connect-item__val">github.com/HafizSyafiqAF</span></span>
+            <svg class="connect-item__ico" viewBox="0 0 256 250" fill="currentColor" aria-hidden="true"><path d="M128 0C57.3 0 0 57.3 0 128c0 56.6 36.7 104.5 87.5 121.5 6.4 1.2 8.8-2.8 8.8-6.2 0-3-.1-13.1-.2-23.8-35.6 7.7-43.1-15.1-43.1-15.1-5.8-14.8-14.2-18.7-14.2-18.7-11.6-7.9.9-7.8.9-7.8 12.9.9 19.6 13.2 19.6 13.2 11.4 19.6 29.9 13.9 37.2 10.6 1.1-8.3 4.5-13.9 8.1-17.1-28.4-3.2-58.3-14.2-58.3-63.3 0-14 5-25.4 13.2-34.4-1.3-3.2-5.7-16.2 1.2-33.9 0 0 10.7-3.4 35.2 13.1 10.2-2.8 21.2-4.3 32-4.3 10.9 0 21.8 1.5 32.1 4.3 24.4-16.6 35.2-13.1 35.2-13.1 7 17.6 2.6 30.6 1.3 33.9 8.2 9 13.2 20.4 13.2 34.4 0 49.2-29.9 60-58.4 63.2 4.6 4 8.7 11.8 8.7 23.7 0 17.1-.1 30.9-.1 35.1 0 3.4 2.3 7.4 8.8 6.1C219.4 232.5 256 184.5 256 128 256 57.3 198.7 0 128 0z"/></svg>
+          </a>
+        </div>
+        <div class="span-4" role="listitem">
+          <a class="connect-item" href="https://instagram.com/hafizsaf_" target="_blank" rel="noopener noreferrer">
+            <span class="connect-item__meta"><span class="connect-item__label">Instagram</span><span class="connect-item__val">@hafizsaf_</span></span>
+            <svg class="connect-item__ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 23.1c34.2 0 38.2.1 51.7.7 12.5.6 19.3 2.7 23.8 4.4 6 2.3 10.2 5.1 14.7 9.6s7.3 8.7 9.6 14.7c1.8 4.5 3.8 11.3 4.4 23.8.6 13.5.7 17.5.7 51.7s-.1 38.2-.7 51.7c-.6 12.5-2.7 19.3-4.4 23.8-2.3 6-5.1 10.2-9.6 14.7s-8.7 7.3-14.7 9.6c-4.5 1.8-11.3 3.8-23.8 4.4-13.5.6-17.5.7-51.7.7s-38.2-.1-51.7-.7c-12.5-.6-19.3-2.7-23.8-4.4-6-2.3-10.2-5.1-14.7-9.6s-7.3-8.7-9.6-14.7c-1.8-4.5-3.8-11.3-4.4-23.8-.6-13.5-.7-17.5-.7-51.7s.1-38.2.7-51.7c.6-12.5 2.7-19.3 4.4-23.8 2.3-6 5.1-10.2 9.6-14.7s8.7-7.3 14.7-9.6c4.5-1.8 11.3-3.8 23.8-4.4 13.5-.6 17.5-.7 51.7-.7M128 0C93.2 0 88.9.1 75.2.8 61.6 1.4 52.3 3.6 44.2 6.7c-8.4 3.3-15.6 7.6-22.7 14.8S10 35.7 6.7 44.2C3.6 52.3 1.4 61.6.8 75.2.1 88.9 0 93.2 0 128s.1 39.1.8 52.8c.6 13.6 2.8 22.9 6 31.1 3.3 8.4 7.6 15.6 14.8 22.7s14.3 11.5 22.7 14.8c8.1 3.2 17.4 5.3 31.1 6 13.7.6 18 .8 52.8.8s39.1-.1 52.8-.8c13.6-.6 22.9-2.8 31.1-6 8.4-3.3 15.6-7.6 22.7-14.8s11.5-14.3 14.8-22.7c3.2-8.1 5.3-17.4 6-31.1.6-13.7.8-18 .8-52.8s-.1-39.1-.8-52.8c-.6-13.6-2.8-22.9-6-31.1-3.3-8.4-7.6-15.6-14.8-22.7S220.3 10 211.8 6.7c-8.1-3.2-17.4-5.3-31.1-6C167.1.1 162.8 0 128 0zm0 62.3c-36.3 0-65.7 29.4-65.7 65.7s29.4 65.7 65.7 65.7 65.7-29.4 65.7-65.7-29.4-65.7-65.7-65.7zm0 108.4c-23.6 0-42.7-19.1-42.7-42.7s19.1-42.7 42.7-42.7 42.7 19.1 42.7 42.7-19.1 42.7-42.7 42.7zm83.7-111c0 8.5-6.9 15.4-15.4 15.4s-15.4-6.9-15.4-15.4 6.9-15.4 15.4-15.4 15.4 6.9 15.4 15.4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="close__word" aria-hidden="true">Hafiz Syafiq</p>
+    </div>
+
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <p class="footer__lede">Front-End Development, Full-Stack, dan UI/UX Design.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#proyek">Proyek utama</a></li>
+            <li><a href="#kolaborasi">Kolaborasi</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Proyek utama</h3>
+          <ul>
+            <li><a href="https://github.com/HafizSyafiqAF/kos-manage" target="_blank" rel="noopener noreferrer">KosManage</a></li>
+            <li><a href="https://github.com/HafizSyafiqAF/Nex-Rep" target="_blank" rel="noopener noreferrer">NexRep</a></li>
+            <li><a href="https://github.com/HafizSyafiqAF/MusikkaClass" target="_blank" rel="noopener noreferrer">MusikaClass</a></li>
+            <li><a href="https://github.com/HafizSyafiqAF/Plugin-WP-Absensi-Sekolah" target="_blank" rel="noopener noreferrer">Plugin Absensi WP</a></li>
+            <li><a href="https://github.com/HafizSyafiqAF/tasik-venturas" target="_blank" rel="noopener noreferrer">TasikVenturas</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Web &amp; QA</h3>
+          <ul>
+            <li><a href="https://github.com/HafizSyafiqAF/butik-abaya" target="_blank" rel="noopener noreferrer">Butik Abaya</a></li>
+            <li><a href="https://github.com/ponyonye/jelsatra" target="_blank" rel="noopener noreferrer">Jelsatra (QA)</a></li>
+            <li><a href="https://hafizsyafiqaf.github.io/PWEB/" target="_blank" rel="noopener noreferrer">SundaVerse</a></li>
+            <li><a href="https://hafizsyafiqaf.github.io/pweb-blog/" target="_blank" rel="noopener noreferrer">RacingLine.id</a></li>
+            <li><a href="https://hafizsyafiqaf.github.io/TennisTasikV2/" target="_blank" rel="noopener noreferrer">TennisTasik</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Kontak</h3>
+          <ul>
+            <li><a href="mailto:hafizsyafiq936@gmail.com">Email langsung</a></li>
+            <li><a href="https://github.com/HafizSyafiqAF" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://instagram.com/hafizsaf_" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <span>&copy; 2026 Hafiz Syafiq Ahmad Fauzi</span>
+        <div class="socials">
+          <a href="https://github.com/HafizSyafiqAF" target="_blank" rel="noopener noreferrer" aria-label="GitHub HafizSyafiqAF">
+            <svg class="ic ic-svg ic-20" role="img" aria-hidden="true" fill="currentColor" viewBox="0 0 256 250"><path d="M128 0C57.3 0 0 57.3 0 128c0 56.6 36.7 104.5 87.5 121.5 6.4 1.2 8.8-2.8 8.8-6.2 0-3-.1-13.1-.2-23.8-35.6 7.7-43.1-15.1-43.1-15.1-5.8-14.8-14.2-18.7-14.2-18.7-11.6-7.9.9-7.8.9-7.8 12.9.9 19.6 13.2 19.6 13.2 11.4 19.6 29.9 13.9 37.2 10.6 1.1-8.3 4.5-13.9 8.1-17.1-28.4-3.2-58.3-14.2-58.3-63.3 0-14 5-25.4 13.2-34.4-1.3-3.2-5.7-16.2 1.2-33.9 0 0 10.7-3.4 35.2 13.1 10.2-2.8 21.2-4.3 32-4.3 10.9 0 21.8 1.5 32.1 4.3 24.4-16.6 35.2-13.1 35.2-13.1 7 17.6 2.6 30.6 1.3 33.9 8.2 9 13.2 20.4 13.2 34.4 0 49.2-29.9 60-58.4 63.2 4.6 4 8.7 11.8 8.7 23.7 0 17.1-.1 30.9-.1 35.1 0 3.4 2.3 7.4 8.8 6.1C219.4 232.5 256 184.5 256 128 256 57.3 198.7 0 128 0z"/></svg>
+          </a>
+          <a href="https://instagram.com/hafizsaf_" target="_blank" rel="noopener noreferrer" aria-label="Instagram hafizsaf_">
+            <svg class="ic ic-svg ic-20" role="img" aria-hidden="true" fill="currentColor" viewBox="0 0 256 256"><path d="M128 23.1c34.2 0 38.2.1 51.7.7 12.5.6 19.3 2.7 23.8 4.4 6 2.3 10.2 5.1 14.7 9.6s7.3 8.7 9.6 14.7c1.8 4.5 3.8 11.3 4.4 23.8.6 13.5.7 17.5.7 51.7s-.1 38.2-.7 51.7c-.6 12.5-2.7 19.3-4.4 23.8-2.3 6-5.1 10.2-9.6 14.7s-8.7 7.3-14.7 9.6c-4.5 1.8-11.3 3.8-23.8 4.4-13.5.6-17.5.7-51.7.7s-38.2-.1-51.7-.7c-12.5-.6-19.3-2.7-23.8-4.4-6-2.3-10.2-5.1-14.7-9.6s-7.3-8.7-9.6-14.7c-1.8-4.5-3.8-11.3-4.4-23.8-.6-13.5-.7-17.5-.7-51.7s.1-38.2.7-51.7c.6-12.5 2.7-19.3 4.4-23.8 2.3-6 5.1-10.2 9.6-14.7s8.7-7.3 14.7-9.6c4.5-1.8 11.3-3.8 23.8-4.4 13.5-.6 17.5-.7 51.7-.7M128 0C93.2 0 88.9.1 75.2.8 61.6 1.4 52.3 3.6 44.2 6.7c-8.4 3.3-15.6 7.6-22.7 14.8S10 35.7 6.7 44.2C3.6 52.3 1.4 61.6.8 75.2.1 88.9 0 93.2 0 128s.1 39.1.8 52.8c.6 13.6 2.8 22.9 6 31.1 3.3 8.4 7.6 15.6 14.8 22.7s14.3 11.5 22.7 14.8c8.1 3.2 17.4 5.3 31.1 6 13.7.6 18 .8 52.8.8s39.1-.1 52.8-.8c13.6-.6 22.9-2.8 31.1-6 8.4-3.3 15.6-7.6 22.7-14.8s11.5-14.3 14.8-22.7c3.2-8.1 5.3-17.4 6-31.1.6-13.7.8-18 .8-52.8s-.1-39.1-.8-52.8c-.6-13.6-2.8-22.9-6-31.1-3.3-8.4-7.6-15.6-14.8-22.7S220.3 10 211.8 6.7c-8.1-3.2-17.4-5.3-31.1-6C167.1.1 162.8 0 128 0zm0 62.3c-36.3 0-65.7 29.4-65.7 65.7s29.4 65.7 65.7 65.7 65.7-29.4 65.7-65.7-29.4-65.7-65.7-65.7zm0 108.4c-23.6 0-42.7-19.1-42.7-42.7s19.1-42.7 42.7-42.7 42.7 19.1 42.7 42.7-19.1 42.7-42.7 42.7zm83.7-111c0 8.5-6.9 15.4-15.4 15.4s-15.4-6.9-15.4-15.4 6.9-15.4 15.4-15.4 15.4 6.9 15.4 15.4z"/></svg>
+          </a>
+        </div>
+        <span class="credits">Nama produk dan logo adalah merek dagang pemiliknya masing-masing.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog class="cert-modal" id="cert-modal" aria-labelledby="cert-modal-title">
+  <div class="cert-modal__bar">
+    <p class="cert-modal__title" id="cert-modal-title">Sertifikasi Kompetensi LSP — Junior Web Programmer</p>
+    <button class="cert-modal__close" type="button" data-cert-close>Tutup</button>
+  </div>
+  <img class="cert-modal__img" src="assets/img/sertifikat-lsp-jwp.jpg" alt="Surat Keterangan Sertifikasi Kompetensi LSP Universitas Siliwangi skema Junior Web Programmer atas nama Hafiz Syafiq Ahmad Fauzi" width="722" height="932" loading="lazy" decoding="async">
+</dialog>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script>
+(() => {
+  /* 1. Active nav scroll-spy */
+  const links = [...document.querySelectorAll('.nav__links > .nav__item > .nav__link[href^="#"]')];
+  const pairs = links.map(a => [a, document.querySelector(a.getAttribute('href'))]).filter(([, s]) => s);
+  let spyRaf = 0;
+  const syncSpy = () => {
+    spyRaf = 0;
+    const y = window.scrollY + window.innerHeight * 0.35;
+    let active = pairs[0]?.[0] || null;
+    for (const [a, sec] of pairs) {
+      if (sec.offsetTop <= y) active = a;
+    }
+    for (const [a] of pairs) {
+      if (a === active) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    }
+  };
+  const onScroll = () => { if (!spyRaf) spyRaf = requestAnimationFrame(syncSpy); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  syncSpy();
+
+  /* 2. Silky eased smooth scroll for header & in-page anchor links */
+  const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let scrollAnim = 0;
+  const cancelSmooth = () => { if (scrollAnim) { cancelAnimationFrame(scrollAnim); scrollAnim = 0; } };
+  window.addEventListener('wheel', cancelSmooth, { passive: true });
+  window.addEventListener('touchstart', cancelSmooth, { passive: true });
+  window.addEventListener('keydown', e => {
+    if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) cancelSmooth();
+  });
+
+  const smoothScrollTo = (targetY, hash) => {
+    cancelSmooth();
+    const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const endY = Math.min(Math.max(0, targetY), maxY);
+    if (reduceMQ.matches || Math.abs(endY - window.scrollY) < 4) {
+      window.scrollTo(0, endY);
+      if (hash) history.replaceState(null, '', hash);
+      return;
+    }
+    const startY = window.scrollY;
+    const delta = endY - startY;
+    const dist = Math.abs(delta);
+    const dur = Math.min(900, Math.max(460, dist * 0.32));
+    const t0 = performance.now();
+    const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur);
+      window.scrollTo({ top: startY + delta * easeOutCubic(p), behavior: 'instant' });
+      if (p < 1) {
+        scrollAnim = requestAnimationFrame(step);
+      } else {
+        scrollAnim = 0;
+        if (hash) history.replaceState(null, '', hash);
+      }
+    };
+    scrollAnim = requestAnimationFrame(step);
+  };
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href^="#"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const hash = a.getAttribute('href');
+    if (!hash || hash === '#') return;
+    const target = document.querySelector(hash);
+    if (!target) return;
+    e.preventDefault();
+    const navEl = document.querySelector('.nav');
+    const isCardTarget = target.matches('article.card');
+    const offset = isCardTarget && navEl ? navEl.offsetHeight + 24 : 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    smoothScrollTo(top, hash);
+  });
+
+  /* 3. Lightbox modal for LSP certificate & real project screenshots */
+  const modal = document.getElementById('cert-modal');
+  if (modal && typeof modal.showModal === 'function') {
+    const titleEl = modal.querySelector('#cert-modal-title');
+    const imgEl = modal.querySelector('.cert-modal__img');
+    const openLightbox = (src, title, alt, isPortrait) => {
+      if (titleEl) titleEl.textContent = title;
+      if (imgEl) {
+        imgEl.src = src;
+        imgEl.alt = alt || title;
+        imgEl.removeAttribute('width');
+        imgEl.removeAttribute('height');
+      }
+      modal.classList.toggle('cert-modal--phone', Boolean(isPortrait));
+      modal.showModal();
+    };
+    document.querySelectorAll('[data-cert-open]').forEach(el => {
+      el.addEventListener('click', e => {
+        e.preventDefault();
+        openLightbox(
+          'assets/img/sertifikat-lsp-jwp.jpg',
+          'Sertifikasi Kompetensi LSP — Junior Web Programmer',
+          'Surat Keterangan Sertifikasi Kompetensi LSP Universitas Siliwangi skema Junior Web Programmer atas nama Hafiz Syafiq Ahmad Fauzi',
+          false
+        );
+      });
+    });
+    document.querySelectorAll('[data-shot-open]').forEach(el => {
+      el.addEventListener('click', e => {
+        e.preventDefault();
+        const innerImg = el.querySelector('img');
+        openLightbox(
+          el.getAttribute('data-shot-src') || innerImg?.currentSrc || innerImg?.src || '',
+          el.getAttribute('data-shot-title') || 'Pratinjau Proyek',
+          innerImg?.alt || '',
+          el.getAttribute('data-shot-portrait') === 'true'
+        );
+      });
+    });
+    modal.querySelector('[data-cert-close]')?.addEventListener('click', () => modal.close());
+    modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  }
+})();
+</script>
+</body>
+</html>
